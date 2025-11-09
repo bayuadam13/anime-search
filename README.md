@@ -7,7 +7,7 @@ This project showcases modern React features, Redux state management, Material-U
 
 ## 🌐 Live Demo
 
-[View Live Site](YOUR_NETLIFY_URL_HERE)
+[View Live Site](https://anime-search-yoprint.netlify.app/)
 
 ---
 
@@ -25,7 +25,6 @@ This project showcases modern React features, Redux state management, Material-U
 ### Bonus / Additional Features
 - **Genre badges** on anime details
 - Display **rating/score**
-- **Dark/Light theme toggle**
 - Skeleton loaders for smooth loading experience
 - Clean, modern, and visually appealing UI
 
@@ -41,10 +40,3 @@ This project showcases modern React features, Redux state management, Material-U
 
 ---
 
-## 🚀 Getting Started
-
-### Clone Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd anime-search-app
